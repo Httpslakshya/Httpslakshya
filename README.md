@@ -16,13 +16,12 @@ CS student in Indore who learns by shipping. Most of what I know about agents, R
 
 ## 🛠 What I've Actually Built
 
+**🏺 [Kiln Studio](https://github.com/Httpslakshya/KILN-Studio)** — the all-in-one AI studio for creators. Give it a topic, a PDF, or a long video, and it hands back verified content, animated Reels, ready-to-post carousels, and a full posting schedule. One post used to mean 8 steps across 6 apps; Kiln does all 8.
+it covers the whole workflow: a live trending dashboard (5 sources), topic → animated 1080×1920 video with human voiceover and word-synced captions, long video → editable Reels (face-tracked 9:16 crop, 10 caption styles), 21 carousel templates, a content calendar, and autopost to Instagram with a confirmation step. Capture ideas through its Telegram bot.
+
 **🛡 [AgentPrahari](https://github.com/Httpslakshya/AgentPrahari)** — a pip-installable guardrail layer for AI agents/LLMs, built so integrating real safety checks doesn't mean choosing between "too basic" and "too complex."
 Regex + LLM-as-judge detection, a one-line `shield.wrap()` API, FastAPI/Flask middleware, and native LangChain/CrewAI hooks.
 **Live on [PyPI](https://pypi.org/project/agentprahari/)** as `agentprahari` — `pip install` gets you a working safety layer, not a demo.
-
-**🏺 [Kiln Studio](https://github.com/Httpslakshya/KILN-Studio)** — a single platform for AI content work instead of stitching together separate RAG, fact-checking, and drafting tools.
-PDF RAG (Qdrant) + live multi-domain fact-checking + a 4-agent pipeline (Researcher → Verifier → Writer → Editor) that turns one verified draft into an article, LinkedIn post, carousel, and reel script — guardrails built in via the AgentPrahari console.
-Verified working end-to-end: one input, five outputs.
 
 **🎙 [Cosmo](https://github.com/Httpslakshya/COSMO-AI)** — a voice-activated desktop assistant for Windows built around a real multi-agent loop instead of a single scripted flow.
 Supervisor → Planner → Executor → Critic/Verifier via LangGraph, hybrid-search memory (Chroma Cloud), sub-250ms Whisper STT via Groq.
